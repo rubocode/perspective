@@ -1,0 +1,9 @@
+> [home](/philosophy)
+
+![banner](/perspective/photos/banner.png)
+
+## Situational Awareness
+
+> For we walk by faith, not by sight.  
+> **2 Corinthians 5:7 NKJV**
+
