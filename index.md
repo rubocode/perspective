@@ -9,4 +9,4 @@
 > **2 Corinthians 5:7 NKJV**
 
 * [Introduction](introduction)
-* ⁣
+* [You and The Universe](you-and-the-universe)
