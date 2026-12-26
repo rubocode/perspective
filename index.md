@@ -1,4 +1,5 @@
 > [home](/philosophy)
+> &bull; Work in progress…
 
 ![banner](/perspective/photos/banner.png)
 
