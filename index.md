@@ -12,3 +12,7 @@
 * [You and The Universe](you-and-the-universe)
 * [Origin of Life](origin-of-life)
 * [Absolute Truth](absolute-truth)
+* [Narrative](narrative)
+* [Genetics and Ideology](genetics-and-ideology)
+* [Cognitive and Statistical Intelligence](cognitive-and-statistical-intelligence)
+* [Generalists and Specialists](generalists-and-specialists)
